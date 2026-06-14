@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #d9e4f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.container {
+    background: #f1f5f9;
+    border-radius: 20px;
+    padding: 35px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    box-sizing: border-box;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 25px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background: #1843ba;
+    margin-top: 15px;
+}
+
+p {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    font-style: italic;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 18px;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #374151;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+button {
+    width: 100%;
+    margin-top: 24px;
+    padding: 15px;
+    background: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #0284c7;
+}
+
+.output-card {
+    border-left: 5px solid #38bdf8;
+}
+
+.output-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.08);
+}
+
+.output-label {
+    color: #4b5563;
+}
+
+.output-value {
+    color: #374151;
+    font-weight: 600;
+}
+
+.total-price {
+    color: #059669;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.error-box { 
+    background: #fee2e2; 
+    color: #b91c1c; 
+    padding: 20px; 
+    border: 1px solid #fca5a5; 
+}
